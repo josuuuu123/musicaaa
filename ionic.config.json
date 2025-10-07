@@ -1,0 +1,7 @@
+{
+  "name": "routes_autonomo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
