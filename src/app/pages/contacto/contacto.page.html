@@ -1,0 +1,30 @@
+<ion-header>
+	<ion-toolbar>
+	<ion-title>Contacto</ion-title>
+	</ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding page-bg">
+	<div class="center-container">
+		<h2>Bienvenido a mi página</h2>
+		<p>Contenido principal de la página de contacto.</p>
+			<ion-button color="primary" (click)="openModal()">Abreme jeje</ion-button>
+	</div>
+
+	<ion-modal class="custom-modal" [isOpen]="isModalOpen" (ionModalDidDismiss)="isModalOpen = false">
+		<ng-template>
+				<div class="modal-wrapper">
+					<div class="modal-bg"></div>
+					<div class="modal-body">
+						<ion-button class="mute-btn" fill="clear" color="light" (click)="toggleMute()">
+							<ion-icon [name]="isMuted ? 'volume-mute' : 'volume-high'"></ion-icon>
+						</ion-button>
+						<div class="modal-buttons">
+							<ion-button routerLink="/inicio" fill="solid" style="--background: rgba(255,255,255,0.95); --color: #111;" expand="block" (click)="closeModal()">Ir a inicio</ion-button>
+							<ion-button fill="solid" style="--background: rgba(255,255,255,0.95); --color: #111;" expand="block" (click)="closeModal()">Cerrar</ion-button>
+						</div>
+					</div>
+				</div>
+		</ng-template>
+	</ion-modal>
+</ion-content>
